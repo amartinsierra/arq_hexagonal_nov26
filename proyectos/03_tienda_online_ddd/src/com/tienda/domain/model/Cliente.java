@@ -6,7 +6,7 @@ public class Cliente {
 
     private final Long id;
     private final String nombre;
-    private final String email;
+    private String email;
     private boolean activo;
 
     public Cliente(Long id, String nombre, String email) {
@@ -42,4 +42,9 @@ public class Cliente {
     public String getEmail() {
         return email;
     }
+
+	public void setEmail(String email) {
+		this.email = email;
+	}
+    
 }

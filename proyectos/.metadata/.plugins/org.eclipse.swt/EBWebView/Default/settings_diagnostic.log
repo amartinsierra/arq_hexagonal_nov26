@@ -298,3 +298,7 @@
 {"logTime": "1130/083816", "level": "INFO", "message": "Preference changed: name=edge_rewards.hva_promotions, new_value=[object], source=unknown"}
 {"logTime": "1130/083826", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
 {"logTime": "1130/083826", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1130/113147", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1130/113147", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1130/113147", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1130/113157", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
