@@ -1,5 +1,6 @@
 package com.cursospring.pedidos.application.service;
 
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
 
@@ -14,6 +15,12 @@ public class PedidoService implements PedidoUseCase {
 	
 	PedidoRepository pedidoRepository;
 	ProductoRepository productoRepository;
+	
+
+	public PedidoService(PedidoRepository pedidoRepository, ProductoRepository productoRepository) {
+		this.pedidoRepository = pedidoRepository;
+		this.productoRepository = productoRepository;
+	}
 
 	@Override
 	public Optional<Pedido> realizarPedido(Integer codigoProducto, int unidades) {
@@ -22,7 +29,7 @@ public class PedidoService implements PedidoUseCase {
 			throw new IllegalArgumentException("Producto no existente");
 		}
 		DefinirPedidoService definirService=new DefinirPedidoService();
-		Pedido temporal=new Pedido(codigoProducto,unidades,null,null);
+		Pedido temporal=new Pedido(codigoProducto,unidades,null,LocalDateTime.now());
 		definirService.configurarPedido(temporal, optProducto.get());
 		return pedidoRepository.guardarPedido(temporal);
 				
