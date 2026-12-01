@@ -1,10 +1,17 @@
 package com.formacion.domain.model;
 
+import java.util.ArrayList;
+import java.util.List;
+
+import com.formacion.domain.event.ReservaEvent;
+import com.formacion.domain.event.ReservaObserver;
+
 public class Curso {
 	private final Long id;
 	private String nombre;
 	private Dinero precio;
 	private int plazasDisponibles;
+	private List<ReservaObserver> observers=new ArrayList<ReservaObserver>(); 
     public Curso(Long id,String nombre,Dinero precio,int plazasDisponibles) {
 
         if (id == null || id <= 0) {
@@ -28,6 +35,9 @@ public class Curso {
         this.precio = precio;
         this.plazasDisponibles = plazasDisponibles;
     }
+    public void registrarObserver(ReservaObserver observer) {
+    	observers.add(observer);
+    }
     //método de negocio
     public void reservarPlaza() {
 
@@ -38,8 +48,13 @@ public class Curso {
         }
 
         plazasDisponibles--;
+        notifyObservers();
     }
 
+    private void notifyObservers() {
+    	ReservaEvent event=new ReservaEvent(nombre, plazasDisponibles);
+    	observers.forEach(ob->ob.handle(event));
+    }
     public void liberarPlaza() {
         plazasDisponibles++;
     }

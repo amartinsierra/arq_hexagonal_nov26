@@ -472,3 +472,9 @@
 {"logTime": "1201/110522", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
 {"logTime": "1201/110532", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
 {"logTime": "1201/110553", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/130416", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1201/130416", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1201/130416", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/130426", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1201/131027", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/131033", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}

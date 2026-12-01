@@ -1,5 +1,6 @@
 package com.formacion.application.service;
 
+import com.formacion.application.event.handler.LogReservaObserver;
 import com.formacion.application.usecase.in.MatricularAlumnoUseCase;
 import com.formacion.domain.model.Alumno;
 import com.formacion.domain.model.Curso;
@@ -34,7 +35,8 @@ public class MatricularAlumnoService implements MatricularAlumnoUseCase {
         // 1. Recuperar los agregados necesarios
         Alumno alumno = alumnoRepository.buscarPorId(alumnoId);
         Curso curso = cursoRepository.buscarPorId(cursoId);
-       
+        //registro de observador de evento en curso
+        curso.registrarObserver(new LogReservaObserver());
         // 2. Aplicar las reglas de negocio
         matriculacionService.validarYReservar(alumno, curso);
 
