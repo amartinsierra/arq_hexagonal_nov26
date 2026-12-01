@@ -460,3 +460,15 @@
 {"logTime": "1201/080411", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
 {"logTime": "1201/080414", "level": "INFO", "message": "Preference changed: name=profile.observed_session_time, new_value=[object], source=unknown"}
 {"logTime": "1201/080421", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1201/102033", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/102044", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/104233", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1201/104233", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1201/104233", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/104243", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1201/104409", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/110522", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1201/110522", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1201/110522", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1201/110532", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1201/110553", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
