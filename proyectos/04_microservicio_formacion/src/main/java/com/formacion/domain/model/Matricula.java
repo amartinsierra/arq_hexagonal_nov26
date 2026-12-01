@@ -14,6 +14,14 @@ public class Matricula {
         this.importe = importe;
         this.estado = EstadoMatricula.PENDIENTE;
     }
+    public Matricula(Long id, Long alumnoId,Long cursoId,Dinero importe,EstadoMatricula estadoMatricula) {
+    	//validación de datos de entrada pendiente....
+        this.id = id;
+        this.alumnoId = alumnoId;
+        this.cursoId = cursoId;
+        this.importe = importe;
+        this.estado = estadoMatricula;
+    }
     //método de negocio
     public void confirmar() {
 

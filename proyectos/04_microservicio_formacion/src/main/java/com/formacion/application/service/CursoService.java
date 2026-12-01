@@ -4,19 +4,30 @@ import java.util.Optional;
 
 import com.formacion.application.usecase.in.CursoUseCase;
 import com.formacion.domain.model.Curso;
+import com.formacion.domain.repository.CursoRepository;
 
 public class CursoService implements CursoUseCase {
-
-	@Override
-	public Long alta(Curso curso) {
-		// TODO Auto-generated method stub
-		return null;
+	CursoRepository cursoRepository;
+	
+	public CursoService(CursoRepository cursoRepository) {
+		super();
+		this.cursoRepository = cursoRepository;
 	}
 
 	@Override
+	public Long alta(Curso curso) {
+		if (cursoRepository.buscarPorId(curso.getId())!=null) {
+            throw new IllegalArgumentException(
+                    "Ya existe un curso con ese id");
+        }
+
+        cursoRepository.guardar(curso);
+
+        return curso.getId();
+	}
+	@Override
 	public Optional<Curso> buscar(Long id) {
-		// TODO Auto-generated method stub
-		return Optional.empty();
+		return Optional.of(cursoRepository.buscarPorId(id));
 	}
 
 }
