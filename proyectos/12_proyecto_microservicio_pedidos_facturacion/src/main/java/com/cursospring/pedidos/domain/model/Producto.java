@@ -32,7 +32,7 @@ public class Producto {
 		return codigoProducto;
 	}
 	public void actualizarStock(int unidades) {
-		if(unidades<stock) {
+		if(unidades>stock) {
 			throw new IllegalArgumentException("No hay suficientes unidades en stock");
 		}
 		stock-=unidades;
