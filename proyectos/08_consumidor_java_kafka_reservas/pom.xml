@@ -16,7 +16,7 @@
     </plugins>
   </build>
   <dependencies>
-	 <dependency>
+	<dependency>
 	    <groupId>org.apache.kafka</groupId>
 	    <artifactId>kafka-clients</artifactId>
 	    <version>4.4.0</version>
