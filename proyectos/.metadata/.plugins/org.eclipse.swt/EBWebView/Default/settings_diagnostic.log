@@ -533,3 +533,7 @@
 {"logTime": "1202/080710", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
 {"logTime": "1202/080710", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
 {"logTime": "1202/080720", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1202/082820", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1202/082820", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1202/082820", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1202/082830", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
