@@ -76,6 +76,9 @@ public class PedidoService {
                 "PedidoCreado",
                 payload
         );
+        if(evento.importe().doubleValue()>500) {
+        	throw new IllegalArgumentException("Exceso de importe");
+        }
         //guarda el evento
         outboxDAO.save(outboxEvent);
     }
