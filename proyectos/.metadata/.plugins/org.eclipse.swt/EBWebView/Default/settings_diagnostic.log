@@ -651,3 +651,13 @@
 {"logTime": "1203/081532", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
 {"logTime": "1203/081540", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
 {"logTime": "1203/081540", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1203/083256", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1203/083336", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1203/083336", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1203/083336", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1203/083346", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1203/083548", "level": "INFO", "message": "Preference changed: name=language_dwell_time_average, new_value=[object], source=unknown"}
+{"logTime": "1203/083548", "level": "INFO", "message": "Preference changed: name=language_usage_count, new_value=[object], source=unknown"}
+{"logTime": "1203/083548", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
+{"logTime": "1203/083558", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1203/085130", "level": "INFO", "message": "Preference changed: name=language_model_counters, new_value=[object], source=unknown"}
