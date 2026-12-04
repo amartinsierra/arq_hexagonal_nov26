@@ -16,14 +16,17 @@ import com.formacion.domain.repository.AlumnoRepository;
 import com.formacion.domain.repository.CursoRepository;
 import com.formacion.domain.repository.MatriculaRepository;
 import com.formacion.infraesructure.adapter.out.comunication.clienthttp.FormacionClient;
+import com.formacion.infraesructure.adapter.out.comunication.service.AulaService;
+import com.formacion.infraesructure.adapter.out.comunication.service.ProfesorService;
 import com.formacion.infraesructure.adapter.out.messaging.kafka.NotificadorReservaKafka;
 
 @Configuration
 public class AppConfig {
 	NotificadorReservaKafka notificador;
+	AulaService aulaService;
+	ProfesorService profesorService;
 	
-	
-	public AppConfig(NotificadorReservaKafka notificador) {
+	public AppConfig(NotificadorReservaKafka notificador,AulaService aulaService,ProfesorService profesorService) {
 		this.notificador = notificador;
 	}
 	@Bean
@@ -32,7 +35,7 @@ public class AppConfig {
 	}
 	@Bean
 	public CursoUseCase cursosService(CursoRepository cursoRepository) {
-		return new CursoService(cursoRepository);
+		return new CursoService(cursoRepository,aulaService,profesorService);
 	}
 	@Bean
 	public MatricularAlumnoUseCase matriculasService(AlumnoRepository alumnoRepository,CursoRepository cursoRepository,MatriculaRepository matriculaRepository) {

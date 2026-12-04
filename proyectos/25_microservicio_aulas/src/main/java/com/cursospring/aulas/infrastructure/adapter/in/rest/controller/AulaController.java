@@ -4,12 +4,13 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.cursospring.aulas.application.service.AulaService;
 import com.cursospring.aulas.infrastructure.adapter.in.rest.dtos.AulaRequestDto;
 import com.cursospring.aulas.infrastructure.adapter.in.rest.dtos.AulaResponseDto;
-
+@RequestMapping("aulas")
 @RestController
 public class AulaController {
 	AulaService aulaService;

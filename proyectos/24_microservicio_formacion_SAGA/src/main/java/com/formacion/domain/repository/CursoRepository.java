@@ -5,4 +5,5 @@ import com.formacion.domain.model.Curso;
 public interface CursoRepository {
 	Curso buscarPorId(Long id);
 	void guardar(Curso curso);
+	void anular(Curso curso);
 }

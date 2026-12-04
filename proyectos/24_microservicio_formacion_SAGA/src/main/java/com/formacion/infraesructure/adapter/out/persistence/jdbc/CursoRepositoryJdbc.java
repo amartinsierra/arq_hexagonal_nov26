@@ -52,4 +52,10 @@ public class CursoRepositoryJdbc implements CursoRepository {
     			curso.getPlazasDisponibles());
     }
 
+	@Override
+	public void anular(Curso curso) {
+		template.update("delete from cursos where id=?",curso.getId());
+		
+	}
+
 }
