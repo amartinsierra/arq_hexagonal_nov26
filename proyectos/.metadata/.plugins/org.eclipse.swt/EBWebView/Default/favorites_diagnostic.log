@@ -102,3 +102,22 @@
 2026-12-03 08:15:30.138: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-03 08:15:30.138: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-03 08:15:30.138: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 15:15:07.043: [INFO] CurrentProfilePath: C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 15:15:07.043: [INFO] Profiles total count: 1
+2026-12-03 15:15:07.043: [INFO] Profile: name=Perfil 1 path=C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T08:04:09.070Z
+2026-12-03 15:15:07.043: [INFO] LastUsedProfileDir: C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-03 15:15:07.043: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T08:04:09.070Z
+2026-12-03 15:15:07.043: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 15:15:07.043: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 15:15:07.043: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 15:15:07.043: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 07:18:01.124: [INFO] CurrentProfilePath: C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 07:18:01.124: [INFO] Profiles total count: 1
+2026-12-04 07:18:01.124: [INFO] Profile: name=Perfil 1 path=C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T15:22:24.087Z
+2026-12-04 07:18:01.125: [INFO] LastUsedProfileDir: C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 07:18:01.125: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\cursos\curso_arquitectura_hexagonal_y_EDA_sep_oct_26\repositorio\proyectos\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T15:22:24.087Z
+2026-12-04 07:18:01.125: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 07:18:01.125: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 07:18:01.125: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 07:18:01.125: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 07:51:59.941: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
