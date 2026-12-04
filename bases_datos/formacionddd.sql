@@ -44,6 +44,31 @@ INSERT INTO `alumnos` VALUES (1,'al1','aaa@gmail.com',1),(2,'al2','a2@gmail.com'
 UNLOCK TABLES;
 
 --
+-- Table structure for table `aulas`
+--
+
+DROP TABLE IF EXISTS `aulas`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `aulas` (
+  `idAula` int NOT NULL,
+  `capacidad` varchar(45) DEFAULT NULL,
+  `ocupada` tinyint DEFAULT NULL,
+  PRIMARY KEY (`idAula`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `aulas`
+--
+
+LOCK TABLES `aulas` WRITE;
+/*!40000 ALTER TABLE `aulas` DISABLE KEYS */;
+INSERT INTO `aulas` VALUES (10,'30',1),(11,'15',0),(12,'25',0);
+/*!40000 ALTER TABLE `aulas` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `cursos`
 --
 
@@ -65,7 +90,7 @@ CREATE TABLE `cursos` (
 
 LOCK TABLES `cursos` WRITE;
 /*!40000 ALTER TABLE `cursos` DISABLE KEYS */;
-INSERT INTO `cursos` VALUES (1,'Java',100,2),(2,'Python',80,1);
+INSERT INTO `cursos` VALUES (1,'Java',100,6),(2,'Python',80,0);
 /*!40000 ALTER TABLE `cursos` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -92,8 +117,34 @@ CREATE TABLE `matriculas` (
 
 LOCK TABLES `matriculas` WRITE;
 /*!40000 ALTER TABLE `matriculas` DISABLE KEYS */;
-INSERT INTO `matriculas` VALUES (1,1,1,100,'PENDIENTE'),(2,1,2,80,'PENDIENTE');
+INSERT INTO `matriculas` VALUES (1,1,1,100,'PENDIENTE'),(2,1,2,80,'PENDIENTE'),(3,2,2,80,'PENDIENTE'),(4,2,1,100,'PENDIENTE'),(5,2,1,100,'PENDIENTE');
 /*!40000 ALTER TABLE `matriculas` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `profesores`
+--
+
+DROP TABLE IF EXISTS `profesores`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `profesores` (
+  `dni` int NOT NULL,
+  `nombre` varchar(45) DEFAULT NULL,
+  `disponible` tinyint DEFAULT NULL,
+  `tematica` varchar(45) DEFAULT NULL,
+  PRIMARY KEY (`dni`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `profesores`
+--
+
+LOCK TABLES `profesores` WRITE;
+/*!40000 ALTER TABLE `profesores` DISABLE KEYS */;
+INSERT INTO `profesores` VALUES (123,'prof1',1,'Java'),(456,'prof2',0,'Angular');
+/*!40000 ALTER TABLE `profesores` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
@@ -105,4 +156,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30 13:57:30
+-- Dump completed on 2026-12-04  9:19:11
