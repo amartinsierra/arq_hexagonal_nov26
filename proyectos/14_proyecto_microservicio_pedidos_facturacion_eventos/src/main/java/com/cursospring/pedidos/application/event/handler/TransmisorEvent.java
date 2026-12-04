@@ -4,11 +4,11 @@ import com.cursospring.pedidos.application.integration.event.NotificadorSinStock
 import com.cursospring.pedidos.domain.event.SinStockEvent;
 import com.cursospring.pedidos.domain.event.SinStockObserver;
 
-public class TransmisoEvent implements SinStockObserver {
+public class TransmisorEvent implements SinStockObserver {
 	NotificadorSinStockEvent notificador;
 	
 
-	public TransmisoEvent(NotificadorSinStockEvent notificador) {
+	public TransmisorEvent(NotificadorSinStockEvent notificador) {
 		super();
 		this.notificador = notificador;
 	}

@@ -10,20 +10,22 @@ import com.cursospring.pedidos.application.usecase.in.PedidoUseCase;
 import com.cursospring.pedidos.application.usecase.in.ProductoUseCase;
 import com.cursospring.pedidos.domain.repository.PedidoRepository;
 import com.cursospring.pedidos.domain.repository.ProductoRepository;
+import com.cursospring.pedidos.infrastructure.adapter.out.messaging.kafka.NotificadorKafka;
 import com.cursospring.pedidos.infrastructure.adapter.out.rest.FacturacionAdapter;
 
 @Configuration
 public class AppConfig {
 	FacturacionAdapter facturacion;
-	
-	public AppConfig(FacturacionAdapter facturacion) {
+	NotificadorKafka notificador;
+	public AppConfig(FacturacionAdapter facturacion,NotificadorKafka notificador) {
 		this.facturacion = facturacion;
+		this.notificador=notificador;
 	}
 
 	@Bean
     public PedidoUseCase pedidosService(PedidoRepository pedidoRepository,
     		ProductoRepository productoRepository) {
-        return new PedidoService(pedidoRepository,productoRepository,facturacion);
+        return new PedidoService(pedidoRepository,productoRepository,facturacion,notificador);
     }
 	
 	@Bean
